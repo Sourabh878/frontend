@@ -1,0 +1,80 @@
+/* Hero Slider Container */
+.slider-container {
+  height: 60vh; /* Shorter for mobile */
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+@media (min-width: 768px) {
+  .slider-container { height: 85vh; } /* Taller for desktop */
+}
+
+.slide {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transition: opacity 1s ease-in-out, transform 1.5s ease-in-out;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  transform: scale(1.1);
+}
+
+.slide.active {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.slide-content h1 {
+  color: #FFD700;
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
+}
+
+@media (min-width: 768px) {
+  .slide-content h1 { font-size: 4rem; }
+}
+
+/* Dots */
+.slider-dots {
+  position: absolute;
+  bottom: 20px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  background: rgba(255,255,255,0.5);
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.dot.active {
+  background: #FFD700;
+  width: 30px;
+  border-radius: 10px;
+}
+
+/* Big CTA Button for Seva */
+.book-seva-btn-large {
+  background: linear-gradient(135deg, #FF9933, #FF6600);
+  color: white;
+  padding: 18px 45px;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(255, 102, 0, 0.3);
+  width: 90%; /* Full width on mobile */
+  max-width: 400px;
+}

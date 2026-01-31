@@ -1,0 +1,131 @@
+/* TICKER */
+.announcement-ticker {
+  background: #f0ddd1; /* Saffron */
+  color: #ec0808;    /* Gold */
+  overflow: hidden;
+  padding: 12px 0;
+  border-bottom: 2px solid #FFD700;
+  white-space: nowrap;
+  display: flex;
+}
+
+.ticker-wrapper {
+  display: inline-flex;
+  animation: scroll-ticker 50s linear infinite;
+}
+
+.ticker-item {
+  padding: 0 40px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+@keyframes scroll-ticker {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); } /* Scrolls halfway because we have 2 identical sets */
+}
+
+/* Pause on hover so devotees can read important news */
+.announcement-ticker:hover .ticker-wrapper {
+  animation-play-state: paused;
+}
+
+
+.book-seva-btn {
+  background: linear-gradient(135deg, #FFD700, #FFA000);
+  color: #4E342E;
+  padding: 16px 40px;
+  border: none;
+  border-radius: 50px;
+  font-weight: 800;
+  font-size: 1.1rem;
+  cursor: pointer;
+  box-shadow: 0 4px 20px rgba(255, 102, 0, 0.4);
+  transition: 0.3s;
+}
+
+.book-seva-btn:hover {
+  transform: scale(1.05) translateY(-3px);
+  background: #FFFFFF;
+  color: #FF6600;
+}
+
+/* EVENTS GRID */
+.events-container {
+  padding: 80px 5%;
+  width:100%;
+  background-color: #FFFBF0;
+}
+
+.section-title {
+  text-align: center;
+  color: #BF360C;
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+}
+
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.event-card {
+  background: white;
+  display: flex;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  transition: 0.3s;
+  border-left: 5px solid #FF9933;
+}
+
+.event-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(255, 153, 51, 0.2);
+}
+
+.event-date-badge {
+  background: #FF9933;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  min-width: 90px;
+}
+
+.day { font-size: 1.8rem; font-weight: 800; }
+.month { font-size: 0.9rem; text-transform: uppercase; }
+
+.event-details {
+  padding: 20px;
+}
+
+.event-details h3 { color: #BF360C; margin-bottom: 8px; }
+.event-details p { color: #666; font-size: 0.95rem; line-height: 1.5; }
+
+.event-link {
+  background: none;
+  border: none;
+  color: #FF6600;
+  font-weight: 700;
+  margin-top: 15px;
+  cursor: pointer;
+}
+@media (max-width: 768px) {
+  .events-grid {
+    grid-template-columns: 1fr;  /* Single column on mobile */
+    gap: 20px;
+    justify-content: start;
+  }
+
+  .event-card {
+    max-width: 100%;  /* Full width on mobile */
+  }
+}

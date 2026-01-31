@@ -1,0 +1,157 @@
+/* Container & Global */
+.admin-layout-wrapper {
+  background-color: #f8fafc;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.manage-sevas-page-wrapper .management-card {
+  padding: 25px;
+  /* This won't affect .management-card on other pages */
+}
+
+.manage-sevas-page-wrapper input {
+  border: 2px solid #ff6600;
+}
+.manage-sevas-main {
+  flex: 1;
+  padding: 30px 5%;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.page-title-area {
+  margin-bottom: 30px;
+  border-left: 6px solid #ff6600;
+  padding-left: 20px;
+}
+
+.page-title-area h1 { font-size: 2rem; color: #0f172a; margin: 0; }
+.page-title-area p { color: #64748b; margin: 5px 0; }
+
+/* Desktop: Side-by-Side Stack */
+.responsive-content-stack {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+
+.form-section { flex: 0 0 400px; }
+.table-section { flex: 1; min-width: 0; } /* min-width: 0 prevents flex child overflow */
+
+/* Card Styling */
+.management-card {
+  background: white;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  border: 1px solid #e2e8f0;
+}
+
+.card-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 25px;
+  color: #bf360c;
+}
+
+.card-top h2 { font-size: 1.25rem; margin: 0; }
+.flex-header { justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+.header-left { display: flex; align-items: center; gap: 10px; }
+
+/* Form Elements */
+.input-field { display: flex; flex-direction: column; gap: 8px; margin-bottom: 18px; }
+.input-field label { font-size: 0.9rem; font-weight: 600; color: #475569; }
+
+.input-row-flex { display: flex; gap: 15px; }
+.input-row-flex .input-field { flex: 1; }
+
+input, textarea, select {
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.submit-seva-btn {
+  width: 100%;
+  background: #ff6600;
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-seva-btn:hover { background: #e65100; transform: translateY(-2px); }
+
+/* Table Styling */
+.scrollable-table-box {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+.admin-data-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px;
+}
+
+.admin-data-table th {
+  text-align: left;
+  padding: 15px;
+  background: #fff5eb;
+  color: #8a4b08;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.admin-data-table td {
+  padding: 15px;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 0.95rem;
+}
+
+.bold-name { font-weight: 700; color: #1e293b; }
+.pill-orange { background: #fff3e0; color: #e65100; padding: 4px 10px; border-radius: 6px; font-weight: 600; font-size: 0.8rem; }
+.status-confirmed { color: #10b981; font-weight: 700; display: flex; align-items: center; gap: 5px; }
+
+/* 📱 Mobile Responsiveness */
+@media (max-width: 1024px) {
+  .responsive-content-stack {
+    flex-direction: column; /* Stack vertically on small screens */
+  }
+
+  .form-section {
+    flex: 1 1 100%;
+    width: 100%;
+  }
+
+  .manage-sevas-main {
+    padding: 20px 15px;
+  }
+
+  .page-title-area h1 { font-size: 1.5rem; }
+  
+  .management-card {
+    padding: 20px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .input-row-flex {
+    flex-direction: column;
+    gap: 0;
+  }
+}

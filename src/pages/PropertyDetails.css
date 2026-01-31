@@ -1,0 +1,154 @@
+.prop-details-wrapper {
+    background-color: #fdfcfb;
+    min-height: 100vh;
+}
+
+.prop-details-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.back-link {
+    background: none;
+    border: none;
+    color: #ff6600;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+/* Main Flex Layout */
+.prop-main-flex {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.prop-content-left {
+    flex: 1.8; /* Takes up more space for images and text */
+    min-width: 0; /* Important fix for Swiper inside Flex */
+}
+
+.prop-sidebar-right {
+    flex: 1; /* Sidebar takes less space */
+    min-width: 340px;
+}
+
+/* Slider Section */
+.prop-slider-section {
+    border-radius: 15px;
+    overflow: hidden;
+    height: 480px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    margin-bottom: 25px;
+}
+
+.prop-swiper-main {
+    width: 100%;
+    height: 100%;
+}
+
+.slide-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Text Content Card */
+.prop-info-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.prop-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.prop-header h1 { margin: 0; font-size: 2rem; color: #1e293b; }
+.prop-badge { background: #fff5eb; color: #ff6600; padding: 5px 15px; border-radius: 20px; font-weight: 700; }
+
+.prop-stats {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 25px;
+    padding: 15px 0;
+    border-top: 1px solid #f1f5f9;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.stat-box { display: flex; align-items: center; gap: 10px; color: #475569; font-weight: 600; }
+
+.prop-rules pre {
+    background: #f8fafc;
+    padding: 15px;
+    border-radius: 10px;
+    white-space: pre-wrap;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.9rem;
+    color: #64748b;
+}
+
+/* Sticky Sidebar Card */
+.booking-card-sticky {
+    position: sticky;
+    top: 100px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.price-display {
+    background: #ff6600;
+    padding: 20px;
+    color: white;
+    text-align: center;
+}
+
+.price-display .amount { display: block; font-size: 1.8rem; font-weight: 800; }
+
+.booking-request-form { padding: 25px; }
+
+.form-item { margin-bottom: 18px; }
+.form-item label { display: block; font-size: 0.85rem; font-weight: 700; margin-bottom: 8px; color: #334155; }
+
+.form-item input, .form-item select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.booking-submit-btn {
+    width: 100%;
+    padding: 15px;
+    background: #0f172a;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.booking-submit-btn:hover { background: #ff6600; transform: translateY(-2px); }
+
+/* 📱 Responsive Mobile Logic */
+@media (max-width: 900px) {
+    .prop-main-flex { flex-direction: column; gap: 20px; }
+    .prop-content-left, .prop-sidebar-right { width: 100%; flex: none; min-width: 100%; }
+    .prop-slider-section { height: 280px; }
+    .booking-card-sticky { position: static; }
+}

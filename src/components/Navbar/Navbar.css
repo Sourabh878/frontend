@@ -1,0 +1,136 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  /* Deep Saffron Gradient */
+  background: linear-gradient(135deg, #FF9933, #FF6600); 
+  padding: 12px 20px;
+  color: #FFFFFF;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  position: relative;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+
+/* Admin Panel: Remains Saffron with White Text */
+.navbar.admin {
+  background: linear-gradient(135deg, #E65100, #BF360C); /* A slightly deeper Saffron for Admin */
+  border-bottom: 3px solid #FFD700; /* Gold bottom border to distinguish Admin */
+}
+
+.navbar.admin .nav-links a,
+.navbar.admin .hamburger,
+.navbar.admin .nav-logo {
+  color: #FFFFFF;
+}
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  font-size: 20px;
+  z-index: 10;
+  color: #FFFFFF;
+}
+
+.nav-logo img {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 2px solid #FFD700; /* Gold accent */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  transition: all 0.3s ease;
+}
+
+.nav-links a {
+  color: #FFFFFF;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+/* Gold Hover Effect */
+.nav-links a:hover {
+  background-color: rgba(255, 215, 0, 0.25);
+  color: #FFD700;
+  transform: translateY(-1px);
+}
+
+.logout-btn {
+  /* Vibrant Gold Gradient */
+  background: linear-gradient(135deg, #FFD700, #FFC107);
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 8px;
+  color: #4E342E; /* Deep brown text for better readability on gold */
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+}
+
+.logout-btn:hover {
+  background: linear-gradient(135deg, #FFC107, #FFA000);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.hamburger {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+  z-index: 10;
+  color: #FFFFFF;
+}
+
+/* 📱 Mobile Styling */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+    margin-left: 10px;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #FF6600; /* Solid Saffron for mobile dropdown */
+    flex-direction: column;
+    display: none;
+    padding: 25px 0;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    gap: 15px;
+    z-index:10;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links a {
+    padding: 12px 20px;
+    width: 90%;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .logout-btn {
+    margin: 15px;
+    margin-left: 25px;
+    align-self: center;
+  }
+}

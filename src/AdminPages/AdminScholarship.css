@@ -1,0 +1,112 @@
+.admin-scholarship-page {
+    padding: 1px;
+    background-color: #f8fafc;
+    min-height: 90vh;
+}
+
+.admin-page-header {
+    margin-bottom: 30px;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 15px;
+}
+
+.admin-page-header h2 {
+    color: #0f172a;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.admin-scholarship-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+/* Form Styles */
+.scholarship-form {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.scholarship-form h3 { margin-top: 0; color: #1e293b; margin-bottom: 20px; }
+
+.input-group { margin-bottom: 20px; }
+.input-group label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #475569;
+}
+
+.input-group textarea {
+    width: 100%;
+    height: 200px;
+    padding: 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    resize: vertical;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 15px;
+    background: #bf953f; /* Gold */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover { background: #aa771c; }
+
+/* Admin List Cards */
+.scholarship-admin-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 5px solid #0f172a;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+}
+
+.truncated-desc {
+    color: #64748b;
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+}
+
+.link-text { color: #ff6600; font-size: 0.85rem; font-weight: bold; text-decoration: none; }
+
+.delete-btn {
+    background: #fee2e2;
+    color: #ef4444;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.delete-btn:hover { background: #ef4444; color: white; }
+
+/* 📱 Responsive */
+@media (max-width: 900px) {
+    .admin-scholarship-grid { grid-template-columns: 1fr; }
+}

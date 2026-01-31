@@ -1,0 +1,98 @@
+.scholarship-page-wrapper {
+    background-color: #f8fafc;
+    min-height: 100vh;
+}
+
+.scholarship-header {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.header-icon {
+    font-size: 3rem;
+    color: #ff9933;
+    margin-bottom: 15px;
+}
+
+.scholarship-header h1 {
+    font-size: 2.5rem;
+    margin: 0;
+}
+
+.scholarship-header p {
+    opacity: 0.8;
+    margin-top: 10px;
+}
+
+.scholarship-container {
+    max-width: 800px;
+    margin: -40px auto 60px; /* Overlaps header slightly for modern look */
+    padding: 0 20px;
+}
+
+.scholarship-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    padding: 40px;
+    border: 1px solid #e2e8f0;
+}
+
+.card-top h3 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #0f172a;
+    border-bottom: 2px solid #ff9933;
+    padding-bottom: 10px;
+    width: fit-content;
+}
+
+.desc-content {
+    margin: 25px 0;
+    line-height: 1.8;
+    color: #334155;
+    white-space: pre-wrap; /* Maintains spacing from DB */
+}
+
+.card-action {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px dashed #cbd5e1;
+}
+
+.apply-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background-color: #ff6600;
+    color: white;
+    padding: 15px 35px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.1rem;
+    transition: 0.3s;
+}
+
+.apply-btn:hover {
+    background-color: #e65100;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(230, 81, 0, 0.3);
+}
+
+.disclaimer {
+    font-size: 0.85rem;
+    color: #94a3b8;
+    margin-top: 15px;
+}
+
+/* 📱 Mobile UI */
+@media (max-width: 600px) {
+    .scholarship-header h1 { font-size: 1.8rem; }
+    .scholarship-card { padding: 25px; }
+    .apply-btn { width: 50%; justify-content: center; }
+}
